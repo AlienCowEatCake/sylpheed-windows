@@ -133,10 +133,10 @@ rm -f "test_applink.c" "test_applink.exe"
 echo -e "\nUSE_OPENSSL_APPLINK=${USE_OPENSSL_APPLINK}\n"
 
 # @note https://github.com/AlienCowEatCake/sylpheed-windows/issues/4
-#curl --retry 5 --fail -LO https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-2.2.0.tar.bz2
-cp -a "${SOURCE_DIR}/sources/gpgme-2.2.0.tar.bz2" ./
-tar -xvpf gpgme-2.2.0.tar.bz2
-cd gpgme-2.2.0
+#curl --retry 5 --fail -LO https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2
+cp -a "${SOURCE_DIR}/sources/gpgme-2.3.1.tar.bz2" ./
+tar -xvpf gpgme-2.3.1.tar.bz2
+cd gpgme-2.3.1
 autoreconf -ivf
 DOXYGEN=false \
 PYTHON=${MINGW_PREFIX}/bin/python3 \
