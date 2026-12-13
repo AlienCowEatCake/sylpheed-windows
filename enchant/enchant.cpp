@@ -463,7 +463,7 @@ void enchant_dict_describe(EnchantDict *dict, EnchantDictDescribeFn fn, void *us
         break;
     }
     dprintf("lang=%s", lang.c_str());
-    fn(lang.c_str(), "Microsoft", "MicrosoftSpellCheckerProvider", "spellcheck.h", user_data);
+    fn(lang.c_str(), "winspell", "WinSpell Provider", "enchant_winspell.dll", user_data);
 }
 
 void enchant_broker_list_dicts(EnchantBroker *broker, EnchantDictDescribeFn fn, void *user_data)
@@ -492,7 +492,7 @@ void enchant_broker_list_dicts(EnchantBroker *broker, EnchantDictDescribeFn fn, 
         }
         const std::string lang = lang_enchant_from_ms(wstring_to_utf8(str));
         dprintf("lang=%s", lang.c_str());
-        fn(lang.c_str(), "Microsoft", "MicrosoftSpellCheckerProvider", "spellcheck.h", user_data);
+        fn(lang.c_str(), "winspell", "WinSpell Provider", "enchant_winspell.dll", user_data);
         CoTaskMemFree(str);
     }
     value->Release();
